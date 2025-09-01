@@ -1,3 +1,4 @@
 export default {
-  devtools: { enabled: true }
+  devtools: { enabled: true },
+  css: ['~/assets/css/main.css']
 }
